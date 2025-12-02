@@ -1,4 +1,5 @@
 
+
 import React, { useState, useMemo, useRef, useEffect } from 'react';
 import { VesselStatsData, BlockConfig, Container, ScheduleData } from '../types';
 
@@ -663,7 +664,7 @@ const VesselStatistics: React.FC<VesselStatisticsProps> = ({ containers, vessels
                           <h4 className="font-bold text-slate-700 mb-2">Strategy</h4>
                           <ul className="list-disc list-inside text-sm text-slate-600 space-y-2">
                               <li>Prioritize discharging into <strong>RTG Blocks</strong>.</li>
-                              <li>If Dis > Available, overflow to <strong>Forklift (RS) Blocks</strong>.</li>
+                              <li>If Dis &gt; Available, overflow to <strong>Forklift (RS) Blocks</strong>.</li>
                           </ul>
                       </div>
                   </div>
